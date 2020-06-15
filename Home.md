@@ -4,6 +4,7 @@
 * 
 ## Week 2 (, 2020)
 * removed ns-3-dev from docker and cloned ns-3-dev from [here](https://github.com/apoorvabhargava/ns-3-dev)
+* For information on how to log and 
 * built TCP Scalable both in linux and ns-3 and got the following graph.
 ![graph before making any changes](https://github.com/manvitha-t/TICN/blob/master/CwndA_old.png)
 * Analysing the above graph we were unclear with the reduction factor. In linux and ns-3, when the first packet got lost cwnd went down from 413 to 200 instead of (413*0.875) 375. Then we realised that that time is being spent in recovery phase to get the ACK of retransmitted packet.
